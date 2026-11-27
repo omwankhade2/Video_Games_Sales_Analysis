@@ -1,11 +1,13 @@
 # Video_Games_Sales_Analysis
 
 Description
+
 This repository contains an Exploratory Data Analysis (EDA) of video game sales data. The project uses Python to analyze video game sales trends and uncover insights related to gaming platforms, genres, publishers, release years, and sales performance across different regions.
 
 The dataset contains information about video games, including their names, platforms, release years, genres, publishers, and sales figures across different geographical regions. The data is analyzed using Python libraries to identify patterns, compare sales performance, and generate meaningful business insights.
 
 Dataset Features
+
 Here's a brief overview of the dataset's features:
 
 Name: Name of the video game.
